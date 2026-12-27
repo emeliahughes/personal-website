@@ -1,5 +1,9 @@
 {
-    "overview": "I study how algorithmically curated platforms shape online communities, identity, visibility, and influence. I am especially interested in how people perceive and position themselves relative to communities they encounter through a feed—even without formally joining a group or forming explicit social ties.",
+    "overview": [
+        "I study how people find community, and decide what to trust, in feeds that an algorithm puts together for them.",
+        "Much of what we know about online community starts with a space that people join or with ties that people build. A recommendation feed can work differently. It gathers people, practices, and shared references around someone before they follow a creator, post a comment, or learn a name for what they are seeing. I study that early moment, when a run of videos starts to look like a group of people, and I ask where someone places themselves in relation to it.",
+        "I use surveys, diaries, interviews, network analysis, and experiments, and I design and build the tools my studies need."
+    ],
     "framework": [
         {"step": "Encounter", "text": "People come across recurring content, people, and practices in a curated feed."},
         {"step": "Recognition", "text": "They begin to perceive shared norms, boundaries, audiences, or identities."},
@@ -19,29 +23,30 @@
         {
             "title": "Algorithmic Communities and Social Perception",
             "description": "How people encounter, recognize, and understand their relationship to communities made visible through algorithmically curated feeds.",
+            "question": "When does a feed start to look like a community, and what does it take to feel part of it?",
             "projects": [
+                {
+                    "id": "dissertation",
+                    "title": "Dissertation: TikTok in everyday life",
+                    "summary": "My dissertation looks at how people experience TikTok in their everyday lives. Participants keep a short daily diary, take part in an exit interview, and share their TikTok history. I set what they said in the moment beside how they look back on it and what the platform recorded.",
+                    "methods": "Daily diaries, interviews, data donation",
+                    "status": "In progress",
+                    "link": null,
+                    "publicationId": null
+                },
                 {
                     "id": "rushtok",
                     "title": "RushTok",
-                    "summary": "A dissertation anchor case centered on RushTok, the annual wave of TikTok content documenting sorority recruitment—especially at the University of Alabama. The study examines how an event becomes an algorithmically assembled community and how viewers recognize, interpret, and position themselves in relation to it.",
-                    "methods": "Interviews, content analysis, event-based community analysis",
-                    "status": "Preprint available",
+                    "summary": "Every August, TikTok carries sorority recruitment at the University of Alabama far beyond campus. In a survey of 71 people, 51 called RushTok a community and only 11 counted themselves as members. That gap between recognizing a community and counting yourself as part of it runs through my research. The study also looks at how people take part and what is at stake for the creators being watched.",
+                    "methods": "Mixed-methods survey, reflexive account of creator outreach",
+                    "status": "Preprint available, 2026",
                     "link": null,
                     "publicationId": "ephemeral-feeds-and-enduring-rituals"
                 },
                 {
-                    "id": "tokornot",
-                    "title": "TokOrNot",
-                    "summary": "An experimental study of how people distinguish their own preferences from a video's perceived popularity and realized reach on TikTok. I designed and developed TokOrNot, a web-based research tool that makes these judgments observable and comparable.",
-                    "methods": "Experiments, system design",
-                    "status": "Preprint available",
-                    "link": null,
-                    "publicationId": "echoes-in-the-algorithm"
-                },
-                {
                     "id": "winter-boots",
                     "title": "Winter Boots",
-                    "summary": "A TikTok content-analysis project examining how users subvert platform affordances through the “winter boots” trend. It traces how coded language, trend participation, and visibility tactics work around platform constraints while producing shared recognition and community.",
+                    "summary": "A content analysis of TikToks that use shopping language, like a “winter boots” sale, alongside political content. I look at how political meaning is made explicit, implied, or left open across video, captions, and hashtags, and how much is left for viewers to work out.",
                     "methods": "Content analysis, qualitative coding",
                     "status": "In progress",
                     "link": null,
@@ -52,46 +57,57 @@
         {
             "title": "Visibility, Influence, and Platform Signals",
             "description": "How users interpret metrics, rankings, interface cues, and incomplete evidence about popularity, credibility, reach, and influence.",
+            "question": "What do people take a view count, a missing number, or a familiar style of video to mean?",
             "projects": [
                 {
-                    "id": "truth-social",
-                    "title": "Truth Social",
-                    "summary": "A network analysis project examining echo chambers, information brokers, and event-driven visibility shifts on Truth Social.",
-                    "methods": "Network analysis, large-scale data collection",
-                    "status": "Completed",
+                    "id": "tokornot",
+                    "title": "TokOrNot",
+                    "summary": "How do people judge what is popular when the numbers are hidden? I designed and built TokOrNot, a web game where people compare pairs of TikTok videos, choose the one they prefer, and guess which one reached more people. Their guesses were only somewhat better than chance, and they usually matched the person’s own taste.",
+                    "methods": "Experiments, system design",
+                    "status": "Preprint available, 2026",
                     "link": null,
-                    "publicationId": "echo-chambers-information-brokers-truth-social"
-                },
-                {
-                    "id": "savethechildren",
-                    "title": "#SaveTheChildren",
-                    "summary": "A study of how QAnon co-opted #SaveTheChildren on Instagram, using concern about child trafficking to draw people toward a broader conspiracy movement. The project examines how activism, misinformation, and networked moral panic became entangled under a shared moral frame.",
-                    "methods": "Qualitative coding, content analysis",
-                    "status": "Completed",
-                    "link": null,
-                    "publicationId": "misinformation-or-activism-mapping-networked-moral-panic-savethechildren"
+                    "publicationId": "echoes-in-the-algorithm"
                 }
             ]
         },
         {
             "title": "Publics, Credibility, and Information Systems",
             "description": "How platform structures shape misinformation, credibility, political communities, and bounded or hardened publics.",
+            "question": "How do platforms and shared identities shape what spreads and what people believe?",
             "projects": [
                 {
                     "id": "viblio",
                     "title": "Viblio",
-                    "summary": "A design and evaluation project exploring how people assess credibility while watching YouTube. I designed and developed Viblio, a browser extension and companion application that lets viewers add and inspect time-linked citations and contextual credibility signals without leaving the video.",
+                    "summary": "When people decide whether to trust a YouTube video, they look at cues like the channel name and the production quality, and those cues sometimes let them down. I designed and developed Viblio, a browser extension that lets viewers add and check citations while they watch. All 12 people in our evaluation found it intuitive and useful.",
                     "methods": "Contextual inquiry, prototyping, user evaluation",
-                    "status": "Completed",
+                    "status": "Published, CHI 2024",
                     "link": null,
                     "publicationId": "viblio-introducing-credibility-signals-and-citations-to-video-sharing-platforms"
                 },
                 {
+                    "id": "truth-social",
+                    "title": "Truth Social",
+                    "summary": "A network analysis of who reposts whom on Truth Social, a platform built around a shared political identity. The project asks how the structure of an alternative platform shapes who gets heard.",
+                    "methods": "Network analysis, large-scale data collection",
+                    "status": "Published, CSCW Companion 2025",
+                    "link": null,
+                    "publicationId": "echo-chambers-information-brokers-truth-social"
+                },
+                {
+                    "id": "savethechildren",
+                    "title": "#SaveTheChildren",
+                    "summary": "A study of how QAnon co-opted #SaveTheChildren on Instagram and used concern about child trafficking to draw people toward a broader conspiracy movement. My collaborators and I analyzed 1,400 posts from 2020 to see how a moral cause can bring different communities together and carry misinformation with it.",
+                    "methods": "Thematic analysis, qualitative coding",
+                    "status": "Published, AoIR 2021",
+                    "link": null,
+                    "publicationId": "misinformation-or-activism-mapping-networked-moral-panic-savethechildren"
+                },
+                {
                     "id": "youth-online-safety",
                     "title": "Youth Online Safety",
-                    "summary": "A project examining mainstream news media narratives around youth online safety and the public framing of risk, responsibility, and platform governance.",
+                    "summary": "A review of 157 news articles about young people’s safety online. The coverage focused on risk and mental health, favored restrictions as the solution, and rarely included what young people themselves had to say.",
                     "methods": "Systematic media review, qualitative analysis",
-                    "status": "Completed",
+                    "status": "Published, CSCW Companion 2024",
                     "link": null,
                     "publicationId": "examining-mainstream-news-media-narratives-youth-online-safety"
                 }

@@ -143,6 +143,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #1f6feb; outline-offs
 .research-program-line { display: flex; justify-content: space-between; width: 100%; }
 .research-program-line + .research-program-line { margin-top: .18em; }
 .research-program-heading p { max-width: 720px; margin: 0; font-size: clamp(1.2rem, 1.65vw, 1.42rem); line-height: 1.55; }
+.research-program-text p + p { margin-top: 1rem; font-size: 1.05rem; line-height: 1.6; }
 .research-program-cards { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; }
 .research-program-cards article { padding: 1.6rem; background: #fff; border: 1px solid rgba(163,33,33,.13); border-radius: 20px; }
 .research-program-cards h3 { margin-bottom: .65rem; }
